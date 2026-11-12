@@ -1,6 +1,6 @@
 cask "gantry" do
-  version "0.52.2"
-  sha256 "e8ad9cd7c94991cbad6fda2525317855b2002ca64da0d0d32f9dc39cdfa15f8d"
+  version "0.53.1"
+  sha256 "88c52cbd93ac0b12471765966761d0a5bfa0f9a3fee4454cbbf6c3f9939c8026"
 
   url "https://github.com/GonService/gantry/releases/download/v#{version}/Gantry-#{version}-macos.zip"
   name "Gantry"
